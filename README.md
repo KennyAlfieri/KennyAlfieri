@@ -3,7 +3,7 @@
 ### Um pouco sobre mim...
 
 - 🔭 Atualmente estou estudando Sistemas de Informação na **Fiap**.
-- 🌱 Estou focado em aprender mais sobre **BackEnd(Java) e FrontEnd(HTML/CSS/JAVASCRIPT)**.
+- 🌱 Estou focado em aprender mais sobre **BackEnd(Java), FrontEnd(HTML/CSS/JAVASCRIPT), Rede de computadores(cisco) e SQL**.
 - 📫 Como me encontrar: **Email: kenny.v.alfieri@gmail.com **
 - ⚡ Curiosidade: **Curioso, vontade de aprender coisas novas sobre tecnologias e sempre buscando melhorar**.
 
